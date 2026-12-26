@@ -1,0 +1,70 @@
+{
+"updated":"2026-12-19",
+"docs":{
+"aadhaar":["Aadhaar card","ஆதார் அட்டை"],
+"bank":["Bank passbook (Aadhaar-linked)","வங்கிப் புத்தகம் (ஆதார் இணைப்புடன்)"],
+"mobile":["Mobile number linked to Aadhaar","ஆதாருடன் இணைந்த மொபைல் எண்"],
+"photo":["Passport-size photos","பாஸ்போர்ட் அளவு புகைப்படங்கள்"],
+"ration":["Ration card","குடும்ப அட்டை"],
+"income":["Income certificate","வருமானச் சான்று"],
+"community":["Community certificate","சாதிச் சான்று"],
+"residence":["Residence / nativity proof","இருப்பிடச் சான்று"],
+"ageproof":["Age proof (birth or school certificate)","வயதுச் சான்று (பிறப்பு / பள்ளிச் சான்று)"],
+"land":["Land records (patta / chitta / adangal)","நில ஆவணங்கள் (பட்டா / சிட்டா / அடங்கல்)"],
+"disability":["Disability certificate / UDID","மாற்றுத்திறன் சான்று / UDID"],
+"mcp":["Pregnancy registration / mother-child (MCP) card","கர்ப்பப் பதிவு / தாய்சேய் நல அட்டை"],
+"girlbirth":["Girl child's birth certificate","பெண் குழந்தையின் பிறப்புச் சான்று"],
+"marks":["Latest mark sheet","சமீபத்திய மதிப்பெண் சான்று"],
+"edu":["Bonafide / admission certificate","கல்விச் சான்று / சேர்க்கைச் சான்று"],
+"business":["Business proof (Udyam / shop licence)","தொழில் சான்று (உத்யம் / கடை உரிமம்)"],
+"plan":["Project report / business plan","திட்ட அறிக்கை"],
+"vendor":["Vending proof / local body certificate","வியாபாரச் சான்று / உள்ளாட்சிச் சான்று"],
+"widow":["Husband's death certificate","கணவரின் இறப்புச் சான்று"],
+"housedoc":["Proof of no pucca house / house-site document","சொந்தப் பக்கா வீடு இல்லை என்ற சான்று / வீட்டுமனை ஆவணம்"],
+"jobcard":["Trade or work proof","தொழில் / வேலைச் சான்று"],
+"elec":["Latest electricity bill","சமீபத்திய மின் கட்டண ரசீது"]
+},
+"steps":{
+"online":[
+["Keep the documents above ready (clear scans or photos if applying online).","மேலே உள்ள ஆவணங்களைத் தயாராக வைத்துக்கொள்ளுங்கள் (ஆன்லைனில் எனில் தெளிவான ஸ்கேன் / புகைப்படம்)."],
+["Open the official website with the button below and register or log in with your mobile number.","கீழே உள்ள பொத்தானில் அதிகாரப்பூர்வ இணையதளத்தைத் திறந்து, மொபைல் எண்ணுடன் பதிவு செய்யவும் / உள்நுழையவும்."],
+["Fill in the form, upload the documents and submit. Note down the application number.","படிவத்தை நிரப்பி, ஆவணங்களைப் பதிவேற்றிச் சமர்ப்பிக்கவும். விண்ணப்ப எண்ணைக் குறித்துக்கொள்ளவும்."],
+["Track the status on the same site. If you need help, visit your nearest e-Sevai / CSC centre.","அதே தளத்தில் நிலையைப் பார்க்கலாம். உதவி தேவைப்பட்டால் அருகிலுள்ள இ-சேவை / CSC மையத்துக்குச் செல்லவும்."]],
+"bank":[
+["Keep the documents above ready.","மேலே உள்ள ஆவணங்களைத் தயாராக வைத்துக்கொள்ளுங்கள்."],
+["Visit your bank branch or post office (or the official website) and ask for the application form.","உங்கள் வங்கிக் கிளை அல்லது அஞ்சலகத்துக்கு (அல்லது இணையதளத்துக்கு) சென்று விண்ணப்பப் படிவத்தைக் கேளுங்கள்."],
+["Fill in the form carefully and submit it with the documents. Keep the acknowledgement.","படிவத்தை கவனமாக நிரப்பி, ஆவணங்களுடன் சமர்ப்பிக்கவும். ஒப்புகைச் சீட்டை வைத்திருக்கவும்."],
+["Check later with the branch or the official site that your application was accepted.","விண்ணப்பம் ஏற்கப்பட்டதா என்பதை பின்னர் கிளையிலோ இணையதளத்திலோ உறுதி செய்யவும்."]],
+"office":[
+["Keep the documents above ready.","மேலே உள்ள ஆவணங்களைத் தயாராக வைத்துக்கொள்ளுங்கள்."],
+["Visit your Gram Panchayat, taluk, block or district office (or the department on the official site) and ask for the form.","கிராம ஊராட்சி, வட்டாட்சியர், வட்டார அல்லது மாவட்ட அலுவலகத்துக்கு (அல்லது இணையதளத்தில் உள்ள துறைக்கு) சென்று படிவத்தைக் கேளுங்கள்."],
+["Submit the form with the documents and collect the acknowledgement.","படிவத்தை ஆவணங்களுடன் சமர்ப்பித்து ஒப்புகைச் சீட்டைப் பெறுங்கள்."],
+["Follow up with the officer using your acknowledgement number. An e-Sevai / CSC centre can also help.","ஒப்புகை எண்ணுடன் அதிகாரியிடம் நிலையைக் கேளுங்கள். இ-சேவை / CSC மையமும் உதவும்."]],
+"health":[
+["Keep your Aadhaar and the card or documents listed above ready.","ஆதார் மற்றும் மேலே உள்ள அட்டை / ஆவணங்களைத் தயாராக வைத்துக்கொள்ளுங்கள்."],
+["Check your eligibility on the official site, or at the help desk of an empanelled hospital.","அதிகாரப்பூர்வ தளத்திலோ பட்டியலிடப்பட்ட மருத்துவமனையின் உதவி மையத்திலோ தகுதியைச் சரிபார்க்கவும்."],
+["Complete the verification and get your health card / e-card issued.","சரிபார்ப்பை முடித்து சுகாதார அட்டை / இ-கார்டைப் பெறுங்கள்."],
+["Show the card at admission for cashless treatment. Ask the hospital help desk if anything is unclear.","சேர்க்கையின்போது அட்டையைக் காட்டி இலவச சிகிச்சை பெறுங்கள். சந்தேகம் இருந்தால் மருத்துவமனை உதவி மையத்தில் கேளுங்கள்."]]
+},
+"help":{
+"csc":["Find your nearest CSC (Common Service Centre)","அருகிலுள்ள CSC மையத்தைக் கண்டறிய","https://findmycsc.nic.in"],
+"myscheme":["myScheme – official scheme portal","myScheme – அதிகாரப்பூர்வ திட்டத் தளம்","https://www.myscheme.gov.in"],
+"tn":["Tamil Nadu e-Sevai portal","தமிழ்நாடு இ-சேவை இணையதளம்","https://www.tnesevai.tn.gov.in"]
+},
+"schemes":{
+"pm-kisan":"online:aadhaar,bank,land,mobile","pmfby":"bank:aadhaar,bank,land,mobile","pm-kusum":"online:aadhaar,bank,land,photo","pm-kmy":"online:aadhaar,bank,ageproof,mobile",
+"pmjay":"health:aadhaar,ration,mobile","pmjay-70":"health:aadhaar,ageproof,mobile","pmay-g":"office:aadhaar,bank,ration,housedoc","pmay-u":"online:aadhaar,income,housedoc,bank,photo",
+"ujjwala":"online:aadhaar,ration,bank,photo","jan-dhan":"bank:aadhaar,photo,mobile","pmjjby":"bank:aadhaar,bank,mobile","pmsby":"bank:aadhaar,bank,mobile","apy":"bank:aadhaar,bank,mobile",
+"mudra":"bank:aadhaar,business,plan,photo","standup":"bank:aadhaar,community,business,plan,photo","pmegp":"online:aadhaar,plan,photo,bank,community","pm-vishwakarma":"online:aadhaar,bank,mobile,jobcard,photo",
+"pm-svanidhi":"online:aadhaar,vendor,mobile,bank","sc-scholar":"online:aadhaar,community,income,edu,marks,bank","st-scholar":"online:aadhaar,community,income,edu,marks,bank","obc-scholar":"online:aadhaar,community,income,edu,marks,bank",
+"minority-scholar":"online:aadhaar,income,edu,marks,bank","pm-vidyalaxmi":"online:aadhaar,edu,income,bank,photo","pmmvy":"online:aadhaar,mcp,bank,ageproof","ssy":"bank:girlbirth,aadhaar,photo",
+"lakhpati":"office:aadhaar,bank,ration,photo","mgnrega":"office:aadhaar,bank,photo,residence","eshram":"online:aadhaar,mobile,bank","pm-sym":"online:aadhaar,bank,mobile,ageproof",
+"nsap-old":"office:aadhaar,ageproof,ration,bank,photo","nsap-widow":"office:aadhaar,widow,ration,bank,photo","nsap-disab":"office:aadhaar,disability,ration,bank,photo","udid":"online:aadhaar,disability,photo,mobile",
+"pmkvy":"online:aadhaar,bank,edu,photo","naps":"online:aadhaar,edu,marks,bank,photo","pm-intern":"online:aadhaar,marks,bank,mobile","startup-india":"online:aadhaar,business,plan,mobile",
+"surya-ghar":"online:aadhaar,elec,bank,mobile","pm-vvy":"bank:aadhaar,ageproof,bank,photo","tn-kmut":"office:aadhaar,ration,bank,mobile","tn-pudhumai":"office:aadhaar,edu,bank,photo",
+"tn-nm":"online:aadhaar,edu,mobile","tn-cmchis":"health:ration,income,aadhaar","tn-bus":"office:aadhaar","ker-karunya":"health:ration,aadhaar","ker-pension":"office:aadhaar,ageproof,income,bank,residence",
+"ka-gruha":"online:aadhaar,ration,bank,mobile","ka-yuva":"online:aadhaar,edu,residence,bank","ts-aarogyasri":"health:ration,aadhaar","mh-ladki":"online:aadhaar,residence,income,bank,photo",
+"mh-mjpjay":"health:ration,aadhaar","gj-ma":"health:aadhaar,income,residence","up-kanya":"online:girlbirth,aadhaar,bank,income,residence","wb-lakshmir":"office:aadhaar,residence,bank,photo",
+"wb-swasthya":"office:aadhaar,residence,ration","od-subhadra":"online:aadhaar,bank,residence,mobile","mp-ladli":"online:aadhaar,bank,residence,income,mobile"
+}
+}

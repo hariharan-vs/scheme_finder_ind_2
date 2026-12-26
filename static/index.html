@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b2a5b">
+<meta name="description" content="Find Indian government schemes you may be eligible for, in English, Tamil or Tanglish.">
+<title>SchemeFinder – Find government schemes made for you</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stripe" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="SchemeFinder">
+      <svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#fff"/><circle cx="24" cy="24" r="15" fill="none" stroke="#0b2a5b" stroke-width="2"/><g stroke="#0b2a5b" stroke-width="1.4"><line x1="24" y1="9" x2="24" y2="39"/><line x1="24" y1="9" x2="24" y2="39" transform="rotate(30 24 24)"/><line x1="24" y1="9" x2="24" y2="39" transform="rotate(60 24 24)"/><line x1="24" y1="9" x2="24" y2="39" transform="rotate(90 24 24)"/><line x1="24" y1="9" x2="24" y2="39" transform="rotate(120 24 24)"/><line x1="24" y1="9" x2="24" y2="39" transform="rotate(150 24 24)"/></g><circle cx="24" cy="24" r="3" fill="#0b2a5b"/></svg>
+      <span><b>SchemeFinder</b><small data-i="brandSub"></small></span>
+    </a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-l="en" class="on">English</button>
+      <button type="button" data-l="ta">தமிழ்</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="landing" class="band">
+    <div class="wrap grid">
+      <div class="hero">
+        <p class="eyebrow" data-i="eyebrow"></p>
+        <h1 data-i="title"></h1>
+        <p class="lead" data-i="lead"></p>
+        <div class="cta-row">
+          <button type="button" id="cta" class="btn saf big" data-i="cta"></button>
+          <button type="button" id="cta2" class="btn line-w" data-i="cta2"></button>
+        </div>
+        <ul class="trust"><li data-i="tr1"></li><li data-i="tr2"></li><li data-i="tr3"></li></ul>
+        <div class="stats">
+          <div class="stat"><b id="nSchemes">–</b><span data-i="st1"></span></div>
+          <div class="stat"><b>36</b><span data-i="st2"></span></div>
+          <div class="stat"><b>3</b><span data-i="st3"></span></div>
+        </div>
+      </div>
+
+      <div class="panel" id="assistant" aria-label="Assistant">
+        <div class="phead">
+          <button type="button" id="back" class="icon" aria-label="Back" hidden>←</button>
+          <div class="av">🇮🇳</div>
+          <div class="pt"><b data-i="botName"></b><small data-i="botSub"></small></div>
+          <span class="live" aria-hidden="true"></span>
+        </div>
+        <div class="pmeta"><span id="pstep"></span><span id="ppct"></span></div>
+        <div class="progress" id="pbar" role="progressbar" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0"><span id="pfill"></span></div>
+        <div id="chat" aria-live="polite"></div>
+        <div id="controls"></div>
+        <form id="form" autocomplete="off">
+          <input id="input" type="text" maxlength="300" aria-label="Your message">
+          <button type="button" id="mic" class="micbtn" hidden>🎤</button>
+          <button type="submit" id="send" class="sendbtn" aria-label="Send">➤</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="results" hidden>
+    <div class="rband"><div class="wrap">
+      <p class="eyebrow" id="rEyebrow"></p>
+      <h2 id="rtitle"></h2>
+      <p id="rsub" class="lead"></p>
+      <div id="people" class="scroller people" hidden></div>
+      <div id="summary" class="tags"></div>
+      <div class="cta-row"><button type="button" id="share" class="btn wa"></button><button type="button" id="addp" class="btn line-w"></button><button type="button" id="print" class="btn line-w"></button><button type="button" id="restart" class="btn saf"></button></div>
+    </div></div>
+    <div class="bar2"><div class="wrap">
+      <input id="search" type="search" maxlength="60" aria-label="Search">
+      <div id="tabs" class="scroller" role="tablist"></div>
+      <div id="catChips" class="scroller"></div>
+    </div></div>
+    <div class="wrap"><div id="list" class="cards"></div></div>
+  </section>
+</main>
+
+<div id="detail" class="overlay" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+    <div class="shead"><div class="rc-icon" id="dIcon"></div><h3 id="dTitle"></h3><button type="button" id="dClose" class="icon" aria-label="Close">✕</button></div>
+    <div id="dBody"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap"><p id="disc" data-i="disc"></p></div>
+  <div class="stripe" aria-hidden="true"></div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
